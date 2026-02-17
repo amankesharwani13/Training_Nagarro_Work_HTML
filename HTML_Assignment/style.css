@@ -1,0 +1,27 @@
+ body {
+      background-color: #ffffff;
+    }
+
+    header {
+      background-color: #8fdcaa;
+      padding: 16px 0;
+      text-align: center;
+    }
+
+    header h2 {
+      font-weight: 600;
+      color: #000000;
+    }
+
+    .container {
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .form-label {
+      font-weight: 500;
+    }
+
+    .btn-back {
+      margin: 20px;
+    }
